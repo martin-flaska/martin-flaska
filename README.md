@@ -66,7 +66,7 @@ I've been lucky to work on some interesting projects over the years, from buildi
 [![TuneIn](https://img.shields.io/badge/TuneIn-%23000000.svg?style=for-the-badge&logo=tunein&logoColor=white)](https://tunein.com/)
 
 ### Specialized Technologies
-- **IoT & Smart Home**: KNX, Matter, BT/BLE
+- **IoT & Smart Home**: KNX, Matter, BT/BLE, Home Assistant
 - **Industrial**: SCADA, IEC 60870, CAN/CANopen
 - **Embedded**: Yocto, ARM, x86 architectures
 - **Music Services**: Deezer, iHeart, Pandora, Rhapsody, SiriusXM, TuneIn
